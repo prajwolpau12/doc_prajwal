@@ -1,0 +1,564 @@
+{
+  "source_base_path": "C:/Users/Dell/Desktop/doc",
+  "xrefmap": "xrefmap.yml",
+  "files": [
+    {
+      "type": "Resource",
+      "output": {
+        "resource": {
+          "relative_path": "index.json"
+        }
+      }
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/TestProject1.Test.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/TestProject1.Test.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "TestProject1.Test",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/TestProject1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/TestProject1.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "TestProject1",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WinFormsApp1.AppCommandFactory.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WinFormsApp1.AppCommandFactory.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WinFormsApp1.AppCommandFactory",
+      "Summary": "<p sourcefile=\"api/WinFormsApp1.AppCommandFactory.yml\" sourcestartlinenumber=\"1\">Factory class responsible for creating command objects\nbased on raw command names entered by the user.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WinFormsApp1.ArrayCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WinFormsApp1.ArrayCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WinFormsApp1.ArrayCommand",
+      "Summary": "<p sourcefile=\"api/WinFormsApp1.ArrayCommand.yml\" sourcestartlinenumber=\"1\">Represents an array declaration command that supports\ninteger and real arrays within the BOOSE language.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WinFormsApp1.AssignCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WinFormsApp1.AssignCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WinFormsApp1.AssignCommand",
+      "Summary": "<p sourcefile=\"api/WinFormsApp1.AssignCommand.yml\" sourcestartlinenumber=\"1\">Handles assignment operations in the form:\nassign x = expression.\nThe parser rewrites &quot;x = expr&quot; into &quot;assign x = expr&quot;.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WinFormsApp1.BooleanCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WinFormsApp1.BooleanCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WinFormsApp1.BooleanCommand",
+      "Summary": "<p sourcefile=\"api/WinFormsApp1.BooleanCommand.yml\" sourcestartlinenumber=\"1\">Represents a boolean variable command that supports\ndeclaration and evaluation of boolean expressions.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WinFormsApp1.CallCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WinFormsApp1.CallCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WinFormsApp1.CallCommand",
+      "Summary": "<p sourcefile=\"api/WinFormsApp1.CallCommand.yml\" sourcestartlinenumber=\"1\">Represents a command that invokes a previously defined method,\npassing arguments and transferring control to the method body.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WinFormsApp1.CircleCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WinFormsApp1.CircleCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WinFormsApp1.CircleCommand",
+      "Summary": "<p sourcefile=\"api/WinFormsApp1.CircleCommand.yml\" sourcestartlinenumber=\"1\">Represents a command that draws a circle on the canvas\nusing a specified radius expression.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WinFormsApp1.ClearCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WinFormsApp1.ClearCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WinFormsApp1.ClearCommand",
+      "Summary": "<p sourcefile=\"api/WinFormsApp1.ClearCommand.yml\" sourcestartlinenumber=\"1\">Command that clears the canvas to its default background color.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WinFormsApp1.DrawToCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WinFormsApp1.DrawToCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WinFormsApp1.DrawToCommand",
+      "Summary": "<p sourcefile=\"api/WinFormsApp1.DrawToCommand.yml\" sourcestartlinenumber=\"1\">Represents a command that draws a line from the current\ncanvas position to a specified coordinate.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WinFormsApp1.ElseCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WinFormsApp1.ElseCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WinFormsApp1.ElseCommand",
+      "Summary": "<p sourcefile=\"api/WinFormsApp1.ElseCommand.yml\" sourcestartlinenumber=\"1\">Represents the else branch of an if conditional structure.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WinFormsApp1.EndForCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WinFormsApp1.EndForCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WinFormsApp1.EndForCommand",
+      "Summary": "<p sourcefile=\"api/WinFormsApp1.EndForCommand.yml\" sourcestartlinenumber=\"1\">Represents the terminating command for a for-loop.\nHandles loop variable incrementation and control flow.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WinFormsApp1.EndIfCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WinFormsApp1.EndIfCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WinFormsApp1.EndIfCommand",
+      "Summary": "<p sourcefile=\"api/WinFormsApp1.EndIfCommand.yml\" sourcestartlinenumber=\"1\">Represents the terminating command for an if conditional structure.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WinFormsApp1.EndMethodCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WinFormsApp1.EndMethodCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WinFormsApp1.EndMethodCommand",
+      "Summary": "<p sourcefile=\"api/WinFormsApp1.EndMethodCommand.yml\" sourcestartlinenumber=\"1\">Represents the terminating command for a method definition.\nHandles linking with the corresponding method command and\nreturning control to the caller.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WinFormsApp1.EndWhileCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WinFormsApp1.EndWhileCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WinFormsApp1.EndWhileCommand",
+      "Summary": "<p sourcefile=\"api/WinFormsApp1.EndWhileCommand.yml\" sourcestartlinenumber=\"1\">Represents the terminating command for a while-loop.\nHandles loop continuation by jumping back to the\ncorresponding while command.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WinFormsApp1.ExtendedParser.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WinFormsApp1.ExtendedParser.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WinFormsApp1.ExtendedParser",
+      "Summary": "<p sourcefile=\"api/WinFormsApp1.ExtendedParser.yml\" sourcestartlinenumber=\"1\">Extended parser that enhances the base BOOSE parser with\nadditional syntax handling such as assignment rewriting\nand normalized end-block commands.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WinFormsApp1.ExtendedStoredProgram.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WinFormsApp1.ExtendedStoredProgram.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WinFormsApp1.ExtendedStoredProgram",
+      "Summary": "<p sourcefile=\"api/WinFormsApp1.ExtendedStoredProgram.yml\" sourcestartlinenumber=\"1\">Extended implementation of <xref href=\"BOOSE.StoredProgram\" data-throw-if-not-resolved=\"false\"></xref> that adds\nsupport for method calls, a program counter, variable storage,\nand compile-time and runtime stacks.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WinFormsApp1.ForCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WinFormsApp1.ForCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WinFormsApp1.ForCommand",
+      "Summary": "<p sourcefile=\"api/WinFormsApp1.ForCommand.yml\" sourcestartlinenumber=\"1\">Implements a for-loop command in the form:\nfor var = fromExpr to toExpr step stepExpr.\nThe command is linked to an <xref href=\"WinFormsApp1.EndForCommand\" data-throw-if-not-resolved=\"false\"></xref> during compilation\nusing the compile stack in <xref href=\"WinFormsApp1.ExtendedStoredProgram\" data-throw-if-not-resolved=\"false\"></xref>.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WinFormsApp1.Form1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WinFormsApp1.Form1.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WinFormsApp1.Form1",
+      "Summary": null
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WinFormsApp1.IfCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WinFormsApp1.IfCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WinFormsApp1.IfCommand",
+      "Summary": "<p sourcefile=\"api/WinFormsApp1.IfCommand.yml\" sourcestartlinenumber=\"1\">Represents an if conditional command that evaluates a boolean condition\nand controls program flow based on the result.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WinFormsApp1.IntCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WinFormsApp1.IntCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WinFormsApp1.IntCommand",
+      "Summary": "<p sourcefile=\"api/WinFormsApp1.IntCommand.yml\" sourcestartlinenumber=\"1\">Represents an integer variable command that supports\ndeclaration, initialization, and evaluation of integer expressions.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WinFormsApp1.MethodCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WinFormsApp1.MethodCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WinFormsApp1.MethodCommand",
+      "Summary": "<p sourcefile=\"api/WinFormsApp1.MethodCommand.yml\" sourcestartlinenumber=\"1\">Represents a method definition command.\nHandles method declaration, parameter parsing, registration,\nand skipping method bodies during normal execution.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WinFormsApp1.MoveToCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WinFormsApp1.MoveToCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WinFormsApp1.MoveToCommand",
+      "Summary": "<p sourcefile=\"api/WinFormsApp1.MoveToCommand.yml\" sourcestartlinenumber=\"1\">Represents a command that moves the drawing cursor\nto a specified position on the canvas without drawing.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WinFormsApp1.PeekCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WinFormsApp1.PeekCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WinFormsApp1.PeekCommand",
+      "Summary": "<p sourcefile=\"api/WinFormsApp1.PeekCommand.yml\" sourcestartlinenumber=\"1\">Represents a command that retrieves a value from an array\nat a specified index and assigns it to a destination variable.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WinFormsApp1.PenCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WinFormsApp1.PenCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WinFormsApp1.PenCommand",
+      "Summary": "<p sourcefile=\"api/WinFormsApp1.PenCommand.yml\" sourcestartlinenumber=\"1\">Represents a command that sets the current pen colour\nused for drawing operations on the canvas.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WinFormsApp1.PokeCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WinFormsApp1.PokeCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WinFormsApp1.PokeCommand",
+      "Summary": "<p sourcefile=\"api/WinFormsApp1.PokeCommand.yml\" sourcestartlinenumber=\"1\">Represents a command that stores a value into an array\nat a specified index.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WinFormsApp1.RealCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WinFormsApp1.RealCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WinFormsApp1.RealCommand",
+      "Summary": "<p sourcefile=\"api/WinFormsApp1.RealCommand.yml\" sourcestartlinenumber=\"1\">Represents a real (double-precision) variable command that supports\ndeclaration, initialization, and evaluation of real expressions.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WinFormsApp1.RectangleCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WinFormsApp1.RectangleCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WinFormsApp1.RectangleCommand",
+      "Summary": "<p sourcefile=\"api/WinFormsApp1.RectangleCommand.yml\" sourcestartlinenumber=\"1\">Represents a command that draws a rectangle on the canvas\nusing the specified width, height, and optional fill state.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WinFormsApp1.TriangleCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WinFormsApp1.TriangleCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WinFormsApp1.TriangleCommand",
+      "Summary": "<p sourcefile=\"api/WinFormsApp1.TriangleCommand.yml\" sourcestartlinenumber=\"1\">Represents a command that draws a triangle on the canvas\nusing a specified size for both width and height.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WinFormsApp1.WhileCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WinFormsApp1.WhileCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WinFormsApp1.WhileCommand",
+      "Summary": "<p sourcefile=\"api/WinFormsApp1.WhileCommand.yml\" sourcestartlinenumber=\"1\">Represents a while-loop command that repeatedly executes\na block of commands while a condition evaluates to true.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WinFormsApp1.WriteCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WinFormsApp1.WriteCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WinFormsApp1.WriteCommand",
+      "Summary": "<p sourcefile=\"api/WinFormsApp1.WriteCommand.yml\" sourcestartlinenumber=\"1\">Represents a command that writes text to the canvas.\nThe text can be a literal string or the result of an evaluated expression.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WinFormsApp1.canvasApp.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WinFormsApp1.canvasApp.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WinFormsApp1.canvasApp",
+      "Summary": "<p sourcefile=\"api/WinFormsApp1.canvasApp.yml\" sourcestartlinenumber=\"1\">Canvas implementation used by BOOSE commands to draw shapes,\nlines, text, and manage pen state inside a bitmap.</p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WinFormsApp1.resetCommand.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WinFormsApp1.resetCommand.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WinFormsApp1.resetCommand",
+      "Summary": "<p sourcefile=\"api/WinFormsApp1.resetCommand.yml\" sourcestartlinenumber=\"1\">Represents the RESET command.\nClears the stored program and resets the drawing canvas.\nSyntax: <code>reset</code></p>\n"
+    },
+    {
+      "type": "ManagedReference",
+      "source_relative_path": "api/WinFormsApp1.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/WinFormsApp1.html"
+        }
+      },
+      "version": "",
+      "Uid": null,
+      "IsMRef": true,
+      "Title": "WinFormsApp1",
+      "Summary": null
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "api/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "api/toc.html"
+        },
+        ".json": {
+          "relative_path": "api/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/getting-started.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/getting-started.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "docs/introduction.md",
+      "output": {
+        ".html": {
+          "relative_path": "docs/introduction.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "docs/toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "docs/toc.html"
+        },
+        ".json": {
+          "relative_path": "docs/toc.json"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Conceptual",
+      "source_relative_path": "index.md",
+      "output": {
+        ".html": {
+          "relative_path": "index.html"
+        }
+      },
+      "version": ""
+    },
+    {
+      "type": "Toc",
+      "source_relative_path": "toc.yml",
+      "output": {
+        ".html": {
+          "relative_path": "toc.html"
+        },
+        ".json": {
+          "relative_path": "toc.json"
+        }
+      },
+      "version": ""
+    }
+  ],
+  "groups": [
+    {
+      "xrefmap": "xrefmap.yml"
+    }
+  ]
+}
